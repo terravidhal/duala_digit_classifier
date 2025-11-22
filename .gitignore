@@ -1,0 +1,42 @@
+
+---
+
+# ✅ **.gitignore (optimisé pour ce projet)**
+
+Copie-colle ce fichier dans **.gitignore** :
+
+```gitignore
+# Environnements virtuels
+venv/
+env/
+
+# Modèles
+model/*.pkl
+
+# Données audio générées
+dataset/**/*.wav
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# VSCode
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Backups
+*.bak
+*.tmp
+
+active.txt
